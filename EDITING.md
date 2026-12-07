@@ -4,7 +4,7 @@
    The first time, GitHub asks you to approve **Lemon Grove Site Editor**.
    You'll be asked to sign in again about once a day.
 2. Pick what to edit from the left-hand menu:
-   - **Listings**: the cards on the home page and their detail pages. Drag to reorder.
+   - **Projects**: the cards on the home page and their detail pages. Drag to reorder.
    - **Categories**: the filter buttons on the home page.
    - **Pages**: About, Privacy Policy, Terms and any others.
    - **Home page**: the headline, intro image and questions section.
@@ -15,7 +15,7 @@
 ## Images
 
 Upload photos straight from your computer or phone. They're resized and
-converted automatically. Square images work best for listing cards, wide ones
+converted automatically. Square images work best for project cards, wide ones
 for banners.
 
 ## How changes go live
@@ -33,7 +33,7 @@ back to "straight away", publish or delete any unpublished drafts.
 
 ## Hiding something
 
-Each listing and page has **Hide from the site**. Tick it to take it down
+Each project and page has **Hide from the site**. Tick it to take it down
 without deleting it.
 
 ## Something didn't update?

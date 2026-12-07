@@ -1,9 +1,9 @@
 ---
-title: Example Listing One
+title: Example Project One
 label: Card heading
 category: category-one
 verified: true
-summary: A one or two sentence description of the listing. It appears on the home page card and at the top of the listing page.
+summary: A one or two sentence description of the project. It appears on the home page card and at the top of the project page.
 image: /uploads/listings/example-1.svg
 banner: /uploads/listings/example-1-banner.svg
 logo: /uploads/listings/example-logo.svg
@@ -27,7 +27,7 @@ order: 1
 
 ## Overview heading
 
-Replace this with a full description of the listing. You can use **bold**, lists, links and headings.
+Replace this with a full description of the project. You can use **bold**, lists, links and headings.
 
 - First key point
 - Second key point
