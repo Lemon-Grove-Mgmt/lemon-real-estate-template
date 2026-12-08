@@ -1,7 +1,6 @@
 ---
 title: Example Project One
 label: Card heading
-category: category-one
 verified: true
 summary: A one or two sentence description of the project. It appears on the home page card and at the top of the project page.
 image: /uploads/listings/example-1.svg
@@ -23,6 +22,7 @@ stats:
   - label: Figure four
     value: "0"
 order: 1
+hidden: true
 ---
 
 ## Overview heading

@@ -33,4 +33,6 @@ engine's
 [setup guide](https://github.com/Lemon-Grove-Mgmt/lemon-real-estate-engine/blob/main/docs/SETUP.md#adding-a-new-client)
 covers the same steps by hand.
 
-Then replace the demo content, or let the client do it in the editor.
+The sample pages and projects start hidden and everything else starts empty,
+so nothing shows until it's written and saved in the editor (see
+[EDITING.md](EDITING.md)).

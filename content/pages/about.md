@@ -1,6 +1,7 @@
 ---
 title: About Us
 description: Who we are and what we do.
+hidden: true
 ---
 
 _Replace this placeholder with your own About page._

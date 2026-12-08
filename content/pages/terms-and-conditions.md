@@ -1,6 +1,7 @@
 ---
 title: Terms and Conditions
 description: Terms for using this website.
+hidden: true
 ---
 
 _Replace this placeholder with your own terms and conditions._
