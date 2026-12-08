@@ -1,6 +1,7 @@
 ---
 title: Privacy Policy
 description: How we handle your information.
+hidden: true
 ---
 
 _Replace this placeholder with your own privacy policy._

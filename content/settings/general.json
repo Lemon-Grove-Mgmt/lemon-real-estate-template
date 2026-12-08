@@ -1,9 +1,9 @@
 {
-  "siteName": "Your Site Name",
-  "description": "A one-sentence description of your site, used by search engines.",
-  "logo": "/uploads/brand/logo.svg",
+  "siteName": "",
+  "description": "",
+  "logo": "",
   "logoHeight": 40,
-  "favicon": "/uploads/brand/favicon.svg",
+  "favicon": "",
   "theme": {
     "accent": "#facc15",
     "text": "#111827",
@@ -12,25 +12,11 @@
     "footer": "#111827",
     "font": "Poppins"
   },
-  "nav": [
-    {
-      "label": "About",
-      "url": "/about"
-    }
-  ],
+  "nav": [],
   "footer": {
-    "noticeTitle": "Disclaimer heading",
-    "noticeText": "Replace this with your disclaimer or notice text, or clear the heading to hide this box.",
-    "links": [
-      {
-        "label": "Privacy Policy",
-        "url": "/privacy-policy"
-      },
-      {
-        "label": "Terms and Conditions",
-        "url": "/terms-and-conditions"
-      }
-    ],
-    "copyright": "© {year} Your Company. All rights reserved."
+    "noticeTitle": "",
+    "noticeText": "",
+    "links": [],
+    "copyright": ""
   }
 }

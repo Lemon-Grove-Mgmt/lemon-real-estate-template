@@ -1,30 +1,17 @@
 {
   "hero": {
-    "title": "Your headline goes here",
-    "text": "A short introduction to your site. Say what visitors will find and why it matters to them.",
-    "image": "/uploads/brand/hero.svg",
-    "imageAlt": "Describe the image for screen readers",
-    "categoriesLabel": "Browse by category"
+    "title": "",
+    "text": "",
+    "image": "",
+    "imageAlt": "",
+    "categoriesLabel": ""
   },
   "listings": {
-    "heading": "All Projects",
-    "emptyText": "New projects are coming soon."
+    "heading": "",
+    "emptyText": ""
   },
   "faq": {
-    "heading": "Frequently Asked Questions",
-    "items": [
-      {
-        "question": "First question visitors often ask?",
-        "answer": "Replace this with the answer."
-      },
-      {
-        "question": "Second question visitors often ask?",
-        "answer": "Replace this with the answer."
-      },
-      {
-        "question": "Third question visitors often ask?",
-        "answer": "Replace this with the answer."
-      }
-    ]
+    "heading": "",
+    "items": []
   }
 }

@@ -36,6 +36,17 @@ back to "straight away", publish or delete any unpublished drafts.
 Each project and page has **Hide from the site**. Tick it to take it down
 without deleting it.
 
+## Starting out
+
+A new site starts empty. The About, Privacy Policy and Terms pages and the
+three example projects are there as samples, hidden. Replace the sample text,
+untick **Hide from the site** and save, and the page or project goes live.
+Then link it under **Site settings**: About in the menu, Privacy Policy and
+Terms in the footer links.
+
+The site name, logo, menu, home page headline, questions section, footer
+notice and copyright line show once you fill them in.
+
 ## Something didn't update?
 
 Wait a couple of minutes and refresh. If it still hasn't changed, contact your
